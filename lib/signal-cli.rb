@@ -2,7 +2,7 @@
 
 module SignalCli
   # The upstream signal-cli version, plus an optional 4th part for repackaging fixes.
-  VERSION = "0.14.9"
+  VERSION = "0.14.10"
   UPSTREAM_VERSION = VERSION[/\A\d+\.\d+\.\d+/]
 
   # The x86_64-linux-gnu gem bundles upstream's native build here. The ruby gem doesn't.
